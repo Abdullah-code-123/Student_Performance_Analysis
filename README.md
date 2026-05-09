@@ -1,3 +1,3 @@
 # Student Performance Analysis
-Name: Abdullah
+Name: Abdullah Amir
 Course: AIC270 - Programming for AI
